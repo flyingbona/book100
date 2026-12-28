@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffdf79">
+<meta name="theme-color" content="#198b50">
 <meta name="description" content="김영삼도서관에서 만나는 초등학교 입학 전 7세 추천도서 100권">
-<title>입학전 100권 | 김영삼도서관</title>
+<title>취학전 100권 | 김영삼도서관</title>
 <style>
 :root{--paper:#fff9ee;--ink:#25324a;--muted:#68738a;--coral:#ff7668;--yellow:#ffd45c;--blue:#7bc8ef;--mint:#a9dfc6;--lilac:#c9b8f4;--line:#f0e6d6;--white:#fffefd;--navy:#293957}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;line-height:1.58;background-image:radial-gradient(#f7d98c55 1.4px,transparent 1.4px);background-size:22px 22px}
@@ -52,25 +52,87 @@ footer{border-top:2px dashed #e6d8bf;margin-top:34px;padding-top:18px;color:var(
 .intro-dialog-text{margin:0;font-size:16px;line-height:1.9;word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:540px){.intro-dialog-content{padding:21px 19px 26px}.intro-dialog-head{padding:13px 16px}.intro-dialog-text{font-size:15px}}
 
+
+/* Editorial graphic palette from the supplied banner. */
+:root{--paper:#fff6dc;--ink:#173d34;--muted:#4f6560;--coral:#fc43a1;--yellow:#ffedb3;--blue:#086aa9;--mint:#e3f0d9;--lilac:#fac8e3;--line:#d9e2c4;--white:#fffefa;--navy:#174839}
+body{background-image:none;background:var(--paper)}
+.wrap{max-width:1280px;padding:26px 28px 64px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.hero{background:none;box-shadow:none;border:0;border-radius:0;padding:0;overflow:visible}
+.hero:before,.hero:after{display:none}
+.banner-wide{display:block;overflow:hidden;background:#198b50}
+.banner-wide img{display:block;width:100%;height:auto}
+.banner-mobile{display:none}
+.hero-information{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:22px 0 13px;border-bottom:2px solid #198b50}
+.hero-library{color:#106b42;font-weight:900;font-size:14px;margin:0 0 6px;letter-spacing:-.025em}
+.intro{color:var(--ink);font-weight:600;font-size:15px;max-width:none}
+.stats{margin:0;gap:6px;justify-content:flex-end;flex-wrap:wrap}
+.stat{border:1px solid #198b50;background:#fffefa;box-shadow:none;border-radius:3px;padding:7px 10px;font-size:12px;color:var(--ink)}
+.stat b{color:#086aa9;font-size:19px}
+.note{margin:16px 0 9px;color:#49615b}
+.note strong{color:#0e6f44}
+.toolbar{background:#fff6dcf5;padding:12px 0 9px}
+.filters{gap:7px;padding:4px 0 7px}
+.filter{border:1.5px solid #198b50;color:#14533b;border-radius:5px;background:#fffefa;box-shadow:none;font-size:13px}
+.filter:hover{box-shadow:2px 2px 0 #198b50}
+.filter.active{background:#086aa9;border-color:#086aa9;color:#fff;box-shadow:2px 2px 0 #fc43a1}
+.filter:focus-visible,.book[role="button"]:focus-visible,.intro-dialog-close:focus-visible,.to-top:focus-visible{outline:3px solid #086aa9;outline-offset:3px}
+.topic-heading{border:0;border-radius:0;padding:13px 17px;box-shadow:none;color:#173d34;border-left:8px solid #198b50;font-size:clamp(18px,3vw,24px)}
+.topic-heading small{background:#fffefa;color:#174839;border:1px solid #198b50;border-radius:3px}
+.book{border:1px solid #88ad92;border-radius:8px;box-shadow:none}
+.book:hover{transform:translateY(-3px);box-shadow:3px 4px 0 #198b5038}
+.cover-wrap{border-radius:7px 7px 0 0;background:#fffdf5;border-bottom:1px solid #dde4d3}
+.num{color:#a61f68}
+.tag{border-color:#e6b7cf;background:#fce1ef;color:#7e2053;border-radius:4px}
+.call{background:#f9f0cc;border-color:#e8d795;color:#554627}
+.book-intro-link{color:#086aa9}.book-intro-link span{color:#a61f68}
+.intro-dialog{border-color:#198b50;border-radius:10px;box-shadow:6px 6px 0 #086aa9}
+.intro-dialog-head{background:#fcb6db;border-bottom:2px solid #198b50}
+.intro-dialog-label{color:#173d34}
+.intro-dialog-close{border-color:#198b50}.intro-dialog-close:hover{background:#ffedb3}
+.to-top{background:#198b50;color:#fff;border-color:#0f6640;box-shadow:3px 3px 0 #086aa9}
+.to-top:hover{background:#086aa9}
+footer{border-top:1px solid #198b50}
+@media(max-width:760px){.wrap{padding:18px 16px 48px}.hero-information{align-items:flex-start;flex-direction:column}.stats{justify-content:flex-start}}
+@media(max-width:600px){
+ .banner-wide{display:none}
+ .banner-mobile{display:grid;gap:3px}
+ .banner-title{width:100%;aspect-ratio:775/335;background:url("./banner.webp") 0 0 / 264.13% 100% no-repeat}
+ .banner-categories{width:100%;aspect-ratio:552/335;background:url("./banner.webp") 54.65% 0 / 370.83% 100% no-repeat}
+ .hero-information{padding:14px 0 12px;gap:11px}
+ .intro{font-size:14px;line-height:1.7;max-width:none}
+ .stat{padding:6px 9px;font-size:11px}
+ .stat b{font-size:16px}
+ .intro-dialog{width:calc(100% - 32px)}
+}
+
 </style>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="입학전 100권">
+<meta name="apple-mobile-web-app-title" content="취학전 100권">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 </head>
 <body>
 <main class="wrap">
   <header class="hero">
-    <div class="eyebrow">KIM YOUNG-SAM LIBRARY · PICTURE BOOK PICKS</div>
-    <h1>입학전 100권</h1>
-    <p class="intro">학교에 가기 전 아이와 함께 읽으면 좋은 그림책 100권을 모았습니다.<br>마음에 드는 책을 골라 새로운 학교생활을 즐겁게 상상해 보세요.</p>
-    <div class="stats">
-      <div class="stat"><b>100</b>권의 추천도서</div>
-      <div class="stat"><b>5</b>가지 주제</div>
-      <div class="stat"><b>7</b>세 유아 추천</div>
+    <h1 class="sr-only">취학전 100권</h1>
+    <picture class="banner-wide"><img src="./banner.webp" width="2047" height="335" alt=""></picture>
+    <div class="banner-mobile" aria-hidden="true">
+      <div class="banner-title"></div>
+      <div class="banner-categories"></div>
     </div>
-    <div class="hero-mark" aria-hidden="true">📚</div>
+    <div class="hero-information">
+      <div class="hero-copy">
+        <p class="hero-library">김영삼도서관 · 영유아자료실</p>
+        <p class="intro">학교에 가기 전 아이와 함께 읽으면 좋은 그림책 100권을 모았습니다.<br>마음에 드는 책을 골라 새로운 학교생활을 즐겁게 상상해 보세요.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>100</b>권의 추천도서</div>
+        <div class="stat"><b>5</b>가지 주제</div>
+        <div class="stat"><b>7</b>세 유아 추천</div>
+      </div>
+    </div>
   </header>
   <p class="note">김영삼도서관 소장자료를 바탕으로 구성한 추천 목록입니다. 실제 대출 가능 여부는 도서관 자료검색 또는 현장에서 확인해 주세요. <strong>책을 클릭하면 책소개를 볼 수 있어요.</strong></p>
   <section class="toolbar" aria-label="도서 주제 선택">
@@ -1139,7 +1201,7 @@ function render(){
    <span class="call">청구기호 : ${esc(x.callNo)}</span>
    <span class="book-intro-link" aria-hidden="true">책소개 보기 <span>→</span></span>
  </article>`;
- const topicColors=["#ffdf79","#bdebd7","#ffc6bd","#bfe6fa","#dfd2fa"];
+ const topicColors=["#fbd0e7","#f6b3d6","#ffa0cf","#ffedb3","#cde8f4"];
  list.innerHTML=categories.slice(1).map((cat,i)=>{
    const group=shown.filter(x=>x.category===cat);
    if(!group.length)return "";

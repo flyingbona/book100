@@ -1,5 +1,5 @@
-const CACHE = 'library-100-e737408f7838';
-const FILES = ['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE = 'library-100-db6c610c61c1';
+const FILES = ['./','./index.html','./banner.webp','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {
  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
 });

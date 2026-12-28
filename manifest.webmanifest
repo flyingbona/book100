@@ -1,12 +1,12 @@
 {
-  "name": "김영삼도서관 입학전 100권",
-  "short_name": "입학전 100권",
+  "name": "김영삼도서관 취학전 100권",
+  "short_name": "취학전 100권",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fff9ee",
-  "theme_color": "#ffdf79",
+  "background_color": "#fff6dc",
+  "theme_color": "#198b50",
   "icons": [
     {
       "src": "./icon-192.png",
